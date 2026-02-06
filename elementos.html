@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elementos HTML</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS principal -->
+    <link rel="stylesheet" href="css/main.css">
+</head>
+
+<body>
+
+<header class="header">
+    <nav class="nav container">
+        <a href="index.html" class="logo">UPA</a>
+
+        <ul class="nav-menu">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="elementos.html" class="active">Elementos</a></li>
+            <li><a href="tablas.html">Tablas</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+<!-- TEXTO -->
+<section class="section">
+    <div class="container">
+        <h1>Encabezado H1</h1>
+        <h2>Encabezado H2</h2>
+        <h3>Encabezado H3</h3>
+        <h4>Encabezado H4</h4>
+        <h5>Encabezado H5</h5>
+        <h6>Encabezado H6</h6>
+
+        <p>
+            Este es un párrafo de ejemplo con
+            <strong>negritas</strong> y
+            <em>cursivas</em>.
+        </p>
+    </div>
+</section>
+
+<!-- VÍNCULOS -->
+<section class="section section-alt">
+    <div class="container">
+        <h2>Vínculos</h2>
+        <a href="https://www.google.com" target="_blank">Ir a Google</a><br>
+        <a href="tablas.html">Ir a Tablas</a>
+    </div>
+</section>
+
+<!-- LISTAS -->
+<section class="section">
+    <div class="container">
+        <h2>Listas</h2>
+
+        <h3>Lista no ordenada</h3>
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+        </ul>
+
+        <h3>Lista ordenada</h3>
+        <ol>
+            <li>Diseñar</li>
+            <li>Programar</li>
+            <li>Publicar</li>
+        </ol>
+    </div>
+</section>
+
+<!-- IMAGEN -->
+<section class="section section-alt">
+    <div class="container">
+        <h2>Imagen</h2>
+        <img src="assets/images/about.jpg" alt="Imagen de ejemplo">
+    </div>
+</section>
+
+<!-- OBJETO EMBEBIDO (VIDEO SEGURO) -->
+<section class="section">
+    <div class="container">
+        <h2>Objeto embebido (Video)</h2>
+        <p>Ejemplo de video embebido usando iframe.</p>
+
+        <iframe
+            width="560"
+            height="315"
+            src="https://www.youtube.com/embed/UB1O30fR-EE"
+            title="Introducción a HTML"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen>
+        </iframe>
+    </div>
+</section>
+
+<!-- FORMULARIO -->
+<section class="section section-alt">
+    <div class="container">
+        <h2>Formulario</h2>
+
+        <form class="form">
+            <label>Nombre</label>
+            <input type="text" required>
+
+            <label>Correo electrónico</label>
+            <input type="email" required>
+
+            <label>Mensaje</label>
+            <textarea rows="4" required></textarea>
+
+            <label>Tema</label>
+            <select>
+                <option>HTML</option>
+                <option>CSS</option>
+                <option>JavaScript</option>
+            </select>
+
+            <button type="submit" class="btn btn-primary">Enviar</button>
+        </form>
+    </div>
+</section>
+
+</main>
+
+<footer class="footer">
+    <div class="container footer-content">
+        <p>&copy; 2026 Universidad Politécnica de Atlacomúlco</p>
+    </div>
+</footer>
+
+</body>
+</html>
